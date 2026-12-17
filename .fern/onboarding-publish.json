@@ -1,0 +1,10 @@
+{
+  "desiredContentHash": "f9fea514ed0e556ad797c5adc1ec9fde85acb0585942ded5b4599f4493cde24e",
+  "docsUrl": "https://whatcrm-7136.docs.buildwithfern.com",
+  "starter": {
+    "repoOwner": "fern-api",
+    "repoName": "docs-starter-internal",
+    "commitSha": "572bf89d934c52de747c1fad185136827eeb0ce7",
+    "label": "2026-11-19-layout3-centered-tabs"
+  }
+}
